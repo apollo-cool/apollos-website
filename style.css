@@ -5,31 +5,7 @@ body {
   image-rendering: pixelated;
 }
 
-#header {
-    display: flex;
-    margin: 0 auto;
-}
-
-#navbar ul {
-    display: flex;
-    margin: 0.5rem;
-}
-
-#background {
-  background-color: navy;
-  border-style: solid;
-  border-color: white;
-  margin-left: 5rem;
-  margin-right: 5rem;
-  margin-top: 1rem;
-  padding: 2rem;
-}
-
-.digit {
-  border: white;
-}
-
-.digit::before{
+li {
   color: white;
 }
 
@@ -49,12 +25,42 @@ h3 {
   color: white;
 }
 
-li {
-  color: white;
-}
-
 a {
   color: lightblue;
+}
+
+#header {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto;
+}
+
+#main-nav {
+    display: flex;
+    margin: 2rem 0;
+    list-style-type: none;
+    padding: 0;
+}
+
+.navbar-decoration {
+    list-style-type: disc;
+}
+
+#navbar li {
+    margin: 0 1rem;
+    text-decoration: none;
+}
+
+#background {
+  background-color: navy;
+  border-style: solid;
+  border-color: white;
+  margin-left: 5rem;
+  margin-right: 5rem;
+  margin-top: 1rem;
+  padding: 2rem;
 }
 
 #title-image {
