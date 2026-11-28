@@ -1,0 +1,62 @@
+body {
+  background-color: royalblue;
+  background-image: url('images/background.png');
+  background-size: cover;
+  image-rendering: pixelated;
+}
+
+#header {
+    display: flex;
+    margin: 0 auto;
+}
+
+#navbar ul {
+    display: flex;
+    margin: 0.5rem;
+}
+
+#background {
+  background-color: navy;
+  border-style: solid;
+  border-color: white;
+  margin-left: 5rem;
+  margin-right: 5rem;
+  margin-top: 1rem;
+  padding: 2rem;
+}
+
+.digit {
+  border: white;
+}
+
+.digit::before{
+  color: white;
+}
+
+p {
+  color: white;
+}
+
+h1 {
+  color: white;
+}
+
+h2 {
+  color: white;
+}
+
+h3 {
+  color: white;
+}
+
+li {
+  color: white;
+}
+
+a {
+  color: lightblue;
+}
+
+#title-image {
+  scale: 1.5;
+}
