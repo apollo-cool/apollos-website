@@ -1,0 +1,35 @@
+---
+const { title } = Astro.props;
+import "@styles/styles.css";
+---
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>{ title }</title>
+    <link rel="apple-touch-icon" sizes="180x180" href="/favicon/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon/favicon-16x16.png">
+    <link rel="manifest" href="site.webmanifest">
+    <script>import '@scripts/index.js'</script>
+  </head>
+  <body>
+    <div id="background">
+    <div id="header">
+        <img src="/apollo.png" id="title-image" width="228" height="35" alt="APOLLO" />
+
+        <div id="navbar">
+            <ul id = "main-nav">
+                <li><a href = "/gallery.html">Gallery</a></li>
+                <ul class = "navbar-decoration"><li></li></ul>
+                <li><a href = "/projects.html">Projects</a></li>
+                <ul><li class = "navbar-decoration"></li></ul>
+                <li><a href = "/archive.html">Literature Archive</a></li>
+                <ul><li class = "navbar-decoration"></li></ul>
+                <li><a href = "/art_gallery.html">Art Gallery</a></li>
+            </ul>
+        </div>
+    </div>
+    <slot />
+    </div>
+  </body>
+</html>

@@ -1,0 +1,4 @@
+Changelog:
+------------
+- Migrated to Astro
+- Created main header and main pages
